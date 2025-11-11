@@ -1,0 +1,15 @@
+{
+  "Id": "xijielianyuan",
+  "DisplayName": "喜结良缘（自改版）",
+  "Author": "TEFEINK (mod chỉnh sửa)",
+  "Version": "2.1",
+  "GameVersion": 1.251,
+  "Description": "Thêm công trình '囍床' (giường tân hôn) và điều chỉnh hệ thống thuần thú.",
+  "Types": [
+    "ThingDef"
+  ],
+  "LoadPriority": 1,
+  "Includes": [
+    "Settings/ThingDef/Building/Building_S.xml"
+  ]
+}
